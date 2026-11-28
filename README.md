@@ -257,9 +257,9 @@ A leaf-disease classifier evaluated honestly, tested on field photos, and able t
 
 <div align="center">
 
+[![LinkedIn](https://img.shields.io/badge/in_LinkedIn-revant--shukla-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/revant-shukla/)
 [![GitHub](https://img.shields.io/badge/GitHub-revant123-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/revant123)
-<!-- Add your links here, then delete these comment markers:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN)
+<!-- Add your email here, then delete these comment markers:
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL)
 -->
 
