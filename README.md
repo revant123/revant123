@@ -27,12 +27,15 @@
 <div align="center">
 
 <img src="https://img.shields.io/badge/🟢_Open_to-SDE--1_%26_Software_Developer_roles-2ea043?style=for-the-badge&labelColor=0b1d26" />
+<br/>
+<a href="https://drive.google.com/drive/folders/1VGPblZhxn7olV6YL6wCpB6Y2yPOuGq2b?usp=sharing"><img src="https://img.shields.io/badge/AWS_Certified-Cloud_Practitioner-FF9900?style=for-the-badge&labelColor=232F3E" /></a>
+<a href="https://drive.google.com/drive/folders/1VGPblZhxn7olV6YL6wCpB6Y2yPOuGq2b?usp=sharing"><img src="https://img.shields.io/badge/AWS_Certified-AI_Practitioner-FF9900?style=for-the-badge&labelColor=232F3E" /></a>
 
 </div>
 
 ## 👋 About Me
 
-> 🧠 I'm a final-year student who builds **backend systems and likes proving they work**: concurrency tests against a real database, load tests, and CI that blocks a bad merge. I build with AI coding agents (Claude Code) and treat them like a fast junior developer. I plan the work, review every pull request and own what gets merged.
+> 🧠 I'm a final-year **B.Tech Computer Science (Software Engineering)** student at **SRM Institute of Science and Technology, Chennai**, and **AWS Certified** (Cloud Practitioner, AI Practitioner). I build **backend systems and likes proving they work**: concurrency tests against a real database, load tests, and CI that blocks a bad merge. I build with AI coding agents (Claude Code) and treat them like a fast junior developer. I plan the work, review every pull request and own what gets merged.
 
 <table width="100%">
 <tr>
@@ -59,7 +62,7 @@
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/📍_Based_in-India-10B981?style=flat-square&labelColor=0b1d26" />
+<img src="https://img.shields.io/badge/📍_Based_in-Chennai,_India-10B981?style=flat-square&labelColor=0b1d26" />
 <img src="https://img.shields.io/badge/🎯_Focus-Backend_%2B_DevOps-7B2FF7?style=flat-square&labelColor=0b1d26" />
 <img src="https://img.shields.io/badge/🧪_Motto-A_green_test_is_a_claim,_not_proof-FF2E97?style=flat-square&labelColor=0b1d26" />
 
@@ -124,6 +127,30 @@ A leaf-disease classifier evaluated honestly, tested on field photos, and able t
 </tr>
 </table>
 
+## 🏅 &nbsp; Certifications & Achievements
+
+<table width="100%">
+<tr>
+<th>Certification</th>
+<th>Score</th>
+<th>Valid</th>
+</tr>
+<tr>
+<td>☁️ <b><a href="https://drive.google.com/drive/folders/1VGPblZhxn7olV6YL6wCpB6Y2yPOuGq2b?usp=sharing">AWS Certified Cloud Practitioner</a></b> (CLF-C02)</td>
+<td>967 / 1000</td>
+<td>Apr 2026 – Apr 2029</td>
+</tr>
+<tr>
+<td>🤖 <b><a href="https://drive.google.com/drive/folders/1VGPblZhxn7olV6YL6wCpB6Y2yPOuGq2b?usp=sharing">AWS Certified AI Practitioner</a></b> (AIF-C01)</td>
+<td>929 / 1000</td>
+<td>Apr 2026 – Apr 2029</td>
+</tr>
+</table>
+
+- ⚔️ **1,000+ DSA problems** solved across [LeetCode](https://leetcode.com/u/rizzvant11) and [Codeforces](https://codeforces.com/profile/Rizzvant1)
+- 📈 Codeforces rating **1100**; ranked **9,000 of 25,000** (top 36%) in a Codeforces contest
+- 🎓 CGPA **8.4 / 10**, B.Tech CSE, SRM Institute of Science and Technology (expected 2027)
+
 ## ⚡ &nbsp; Tech Stack
 
 <table>
@@ -136,6 +163,9 @@ A leaf-disease classifier evaluated honestly, tested on field photos, and able t
 <td>
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -152,6 +182,7 @@ A leaf-disease classifier evaluated honestly, tested on field photos, and able t
 ![Express JS](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
 </td>
 </tr>
@@ -163,6 +194,7 @@ A leaf-disease classifier evaluated honestly, tested on field photos, and able t
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
 </td>
 </tr>
@@ -199,6 +231,9 @@ A leaf-disease classifier evaluated honestly, tested on field photos, and able t
 
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
 
@@ -258,10 +293,10 @@ A leaf-disease classifier evaluated honestly, tested on field photos, and able t
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/in_LinkedIn-revant--shukla-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/revant-shukla/)
+[![Gmail](https://img.shields.io/badge/Gmail-shuklarevant-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shuklarevant@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-revant123-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/revant123)
-<!-- Add your email here, then delete these comment markers:
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL)
--->
+[![LeetCode](https://img.shields.io/badge/LeetCode-rizzvant11-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/rizzvant11)
+[![Codeforces](https://img.shields.io/badge/Codeforces-Rizzvant1-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/Rizzvant1)
 
 </div>
 
