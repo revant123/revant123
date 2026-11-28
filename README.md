@@ -8,7 +8,7 @@
 <!-- TERMINAL INTRO -->
 <div align="center">
 <a href="https://github.com/revant123">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=1000&color=10B981&center=true&vCenter=true&multiline=false&width=720&lines=%24+whoami;Revant+Shukla+%E2%80%94+Backend+%2B+DevOps+Developer;%24+ls+projects%2F;QuickServe+%7C+QuickKart+%7C+Plant+Disease+Recognition;%24+cat+approach.txt;Build+it.+Test+it.+Prove+it+works.;%24+pytest;290+passed+on+real+PostgreSQL+%2B+Redis" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=1000&color=10B981&center=true&vCenter=true&multiline=false&width=720&lines=Revant+Shukla+%E2%80%94+Backend+%2B+DevOps+Developer;QuickServe+%7C+QuickKart+%7C+Plant+Disease+Recognition;Build+it.+Test+it.+Prove+it+works.;290+passed+on+real+PostgreSQL+%2B+Redis" />
 </a>
 </div>
 
