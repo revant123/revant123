@@ -41,7 +41,7 @@
 <tr>
 <td width="50%" valign="top">
 
-🔭 **Currently building**<br/>[QuickServe](https://github.com/revant123/QuickServe): a food-delivery platform taken from FastAPI to Docker, Kubernetes and Terraform for AWS
+🔭 **Currently building**<br/>[QuickServe](https://github.com/revant123/QuickServe): a food-delivery platform taken from FastAPI to Docker, Kubernetes and Terraform for AWS, [live demo](https://quick-serve-rho.vercel.app/)
 
 🛒 **Shipped**<br/>[QuickKart](https://github.com/revant123/quickkart): quick-commerce checkout that can't oversell or double-charge, [live on Render](https://quickkart-acdk.onrender.com)
 
@@ -87,6 +87,8 @@ Food ordering and delivery platform: a modular monolith with customer, restauran
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+
+**[▶ Live demo](https://quick-serve-rho.vercel.app/)**
 
 </td>
 <td width="33%" valign="top">
