@@ -8,7 +8,7 @@
 <!-- TERMINAL INTRO -->
 <div align="center">
 <a href="https://github.com/revant123">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=1000&color=10B981&center=true&vCenter=true&multiline=false&width=720&lines=Revant+Shukla+%E2%80%94+Backend+%2B+DevOps+Developer;QuickServe+%7C+QuickKart+%7C+Plant+Disease+Recognition;Build+it.+Test+it.+Prove+it+works.;AWS+Certified+%E2%80%94+Cloud+%2B+AI+Practitioner" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=1000&color=10B981&center=true&vCenter=true&multiline=false&width=720&lines=Revant+Shukla+%E2%80%94+Backend%2C+DevOps+%2B+AI%2FML+Developer;QuickServe+%7C+QuickKart+%7C+Plant+Disease+Recognition;Build+it.+Test+it.+Prove+it+works.;AWS+Certified+%E2%80%94+Cloud+%2B+AI+Practitioner" />
 </a>
 </div>
 
@@ -35,7 +35,7 @@
 
 ## 👋 About Me
 
-> 🧠 I'm a final-year **B.Tech Computer Science (Software Engineering)** student at **SRM Institute of Science and Technology, Chennai**, and **AWS Certified** (Cloud Practitioner, AI Practitioner). I build **backend systems and likes proving they work**: concurrency tests against a real database, load tests, and CI that blocks a bad merge. I build with AI coding agents (Claude Code) and treat them like a fast junior developer. I plan the work, review every pull request and own what gets merged.
+> 🧠 I'm a final-year **B.Tech Computer Science (Software Engineering)** student at **SRM Institute of Science and Technology, Chennai**, and **AWS Certified** (Cloud Practitioner, AI Practitioner). I build **backend systems and like proving they work**: concurrency tests against a real database, load tests, and CI that blocks a bad merge. I bring the same rigour to **AI/ML**: leakage-free data splits, testing on real-world photos rather than lab images, and explainable predictions with Grad-CAM. I build with AI coding agents (Claude Code) and treat them like a fast junior developer. I plan the work, review every pull request and own what gets merged.
 
 <table width="100%">
 <tr>
@@ -63,7 +63,7 @@
 <div align="center">
 
 <img src="https://img.shields.io/badge/📍_Based_in-Chennai,_India-10B981?style=flat-square&labelColor=0b1d26" />
-<img src="https://img.shields.io/badge/🎯_Focus-Backend_%2B_DevOps-7B2FF7?style=flat-square&labelColor=0b1d26" />
+<img src="https://img.shields.io/badge/🎯_Focus-Backend_%2B_DevOps_%2B_AI_%26_ML-7B2FF7?style=flat-square&labelColor=0b1d26" />
 <img src="https://img.shields.io/badge/🧪_Motto-A_green_test_is_a_claim,_not_proof-FF2E97?style=flat-square&labelColor=0b1d26" />
 
 </div>
