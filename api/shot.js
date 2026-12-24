@@ -22,6 +22,7 @@ export default async function handler(req, res) {
       defaultViewport: phone ? { width: 390, height: 844, deviceScaleFactor: 2, isMobile: true, hasTouch: true } : { width: 1440, height: 900 },
     });
     const page = await browser.newPage();
+    await page.emulateTimezone('Asia/Kolkata');
     const r = await page.goto(site.url, { waitUntil: 'domcontentloaded', timeout: 80000 });
     if (!r || !r.ok()) throw new Error('Site answered ' + r?.status());
     // Free hosting sleeps: wait until the real app, not the wake-up page, is showing.
