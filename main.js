@@ -64,7 +64,7 @@ $('where').onclick=e=>{const b=e.target.closest('button');if(!b)return;press($('
 
 // Overselling simulation
 const sleep=ms=>new Promise(r=>setTimeout(r,still?0:ms)),CARTON='<svg viewBox="0 0 26 50" aria-hidden="true"><path d="M3 18 8 6h10l5 12v29a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" fill="#fff"/><path d="M7 1h12v6H7z" fill="#bdbdb9"/><path d="M3 24h20v13H3z" fill="#0a0a0a"/></svg>';
-const left=(k,v)=>{const b=$('s'+k).querySelector('b');b.textContent=String(v).replace('-','−')+' left';b.className=v<0?'dots neg':'dots'};
+const left=(k,v)=>{const b=$('s'+k).querySelector('b');b.textContent=v<0?-v+' oversold':v+' left';b.className=v<0?'dots neg':'dots'};
 function crowd(){const m=+$('milk').value;for(const k of[0,1]){$('s'+k).innerHTML=CARTON.repeat(m)+'<b class="dots"></b>';left(k,m);$('c'+k).replaceChildren(...Array.from({length:+$('buyers').value},()=>el('i','')));$('o'+k).replaceChildren()}$('nb').textContent=$('buyers').value;$('nm').textContent=m}
 $('buyers').oninput=$('milk').oninput=crowd;crowd();
 $('run').onclick=async()=>{const N=+$('buyers').value,m=+$('milk').value;crowd();for(const i of['run','buyers','milk'])$(i).disabled=true;
@@ -72,7 +72,8 @@ $('run').onclick=async()=>{const N=+$('buyers').value,m=+$('milk').value;crowd()
  const sell=(k,p)=>{q[k]--;sold[k]++;left(k,q[k]);$('s'+k).querySelectorAll('svg')[sold[k]-1]?.classList.add('gone');p.className=sold[k]>m?'bad':'got'};
  at.forEach((t,i)=>{const a=$('c0').children[i],b=$('c1').children[i];let saw;ev.push([t,()=>{saw=q[0];a.className=b.className='look'}],[t+650,()=>{saw>0?sell(0,a):a.className='no'}],[t+650,()=>{q[1]>=1?sell(1,b):b.className='no'}])});
  ev.sort((x,y)=>x[0]-y[0]);let now=0;for(const[t,f]of ev){if(t-now>12){await sleep((t-now)*1.8);now=t}f()}
- for(const k of[0,1]){const x=sold[k]-m;$('o'+k).replaceChildren(el('b',sold[k]+' sold, '+m+' in stock',{className:'dots'}),x>0?x+(x>1?' customers paid':' customer paid')+' for milk that does not exist.':'No one paid for milk that was not there.')}
+ for(const k of[0,1]){const x=sold[k]-m;const no=N-sold[k];$('o'+k).replaceChildren(el('b',x>0?'Oversold by '+x:'Correct',{className:'dots'}),
+  x>0?`Sold ${sold[k]} packets when only ${m} existed. ${x} ${x>1?'shoppers':'shopper'} paid for nothing.`:k?`Sold ${sold[k]} of ${m} packets. ${no?no+(no>1?' shoppers were':' shopper was')+' told it was sold out, and no one was charged for nothing.':'Everyone got their milk.'}`:N<=m?'There was enough milk for everyone. Add more shoppers to see the bug.':'Lucky timing this run. Run it again and the bug will usually show up.');$('o'+k).className=x>0?'fail':''}
  for(const i of['run','buyers','milk'])$(i).disabled=false;$('run').textContent='Run it again'};
 
 // Skills as keycaps
