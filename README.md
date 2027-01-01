@@ -32,7 +32,7 @@ Quick-commerce grocery platform: 27 dark stores in 12 cities and a 50,000-produc
 - **No overselling:** one atomic `UPDATE` decides who gets the last item, proven by race tests
 - Redis-cached search: **155 → 1,528 requests/s**
 - Razorpay (test mode) with idempotency keys and verified webhooks
-- **189** passing tests; 2,250 orders load-tested at 50/s
+- **229** passing tests; 2,250 orders load-tested at 50/s
 
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -52,7 +52,7 @@ Food ordering and delivery platform with slot booking, rider dispatch and genera
 - **7 specialist AI agents, 41 tools**, with guardrails and user confirmation before actions
 - Fixed a two-rider deadlock by locking offer rows in one order
 - Order history cut from **101 queries to 3**
-- **881** passing tests, CI/CD to Vercel and Render
+- **927** passing tests, CI/CD to Vercel and Render
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![OpenAI Agents SDK](https://img.shields.io/badge/OpenAI_Agents_SDK-412991?style=flat-square)
